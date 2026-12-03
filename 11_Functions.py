@@ -12,3 +12,16 @@ def find_even_numbers(n):
             evens.append(i)
     return evens
 print(find_even_numbers(10))
+
+def sum_all_nums(*nums):
+    total = 0
+    for num in nums:
+        total += num     # same as total = total + num 
+    return total
+print(sum_all_nums(2, 3, 5)) # 10
+
+def generate_groups (team,*args):
+    print(team)
+    for i in args:
+        print(i) 
+generate_groups('Team-1','Asabeneh','Brook','David','Eyob')
