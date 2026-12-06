@@ -1,3 +1,4 @@
+#Exercises: Level 1
 import math
 
 #Declare a function add_two_numbers. It takes two parameters and it returns a sum.
@@ -118,6 +119,7 @@ def add_item (a,b):
     return a
 print(add_item([1,2,3,4],7))
 
+
 #Declare a function named remove_item. It takes a list and an item parameters. 
 # It returns a list with the item removed from it.
 def remove_item(a,b):
@@ -125,15 +127,16 @@ def remove_item(a,b):
     return a
 print(remove_item([1,2,3,4],2))
 
+
 #Declare a function named sum_of_numbers. 
 #It takes a number parameter and it adds all the numbers in that range.
-
 def sum_of_numbers (a):
     total = 0
     for i in range (a+1):
         total += i
     return total
 print (sum_of_numbers(5))
+
 
 #Declare a function named sum_of_odds. 
 #It takes a number parameter and it adds all the odd numbers in that range.
@@ -151,7 +154,47 @@ print(sum_of_odds(5))
 def sum_of_even(a):
     total = 0
     for i in range(a+1):
-        if i%2==0:
+        if i%2 == 0:
             total += i
     return total
 print(sum_of_even(5))
+
+
+#Exercises: Level 2
+
+#Declare a function named evens_and_odds . 
+#It takes a positive integer as parameter and it counts number of evens and odds in the number.
+def evens_and_odds (n):
+    count_odds = 0
+    count_evens = 0
+
+    for i in range (n+1):
+        if i%2== 0:
+            count_evens += 1
+        else:
+            count_odds +=1
+    print("The number of odds are", count_odds)
+    print('The number of evens are', count_evens)
+
+evens_and_odds(100)
+
+
+#Call your function factorial, it takes a whole number as a parameter and it return a factorial of the number
+def factorial(n):
+    fact = 1
+    for i in range (n):
+        fact = fact*(i+1)
+    return fact
+print(factorial(3))
+
+
+#Call your function is_empty, it takes a parameter and it checks if it is empty or not
+def is_empty(value):
+    if len(value) == 0:
+        return True
+    else:
+        return False
+
+
+#Write different functions which take lists. 
+#They should calculate_mean, calculate_median, calculate_mode, calculate_range, calculate_variance, calculate_std (standard deviation).
